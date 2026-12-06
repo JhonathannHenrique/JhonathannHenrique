@@ -29,21 +29,6 @@ Desenvolvedor de software focado em construir produtos digitais rápidos, acess�
 - **Automações** para reduzir tarefas manuais e ganhar produtividade
 - **Inteligência artificial** e novas tecnologias aplicadas a soluções reais
 
-## Projetos em destaque
-
-| Projeto | O que é | Tecnologias | Acesse |
-| --- | --- | --- | --- |
-| [Sistema de agendamento · Garagem Elshaday](https://github.com/JhonathannHenrique/SistemaAgendamento-GaragemElshaday) | Agendamento online para estética automotiva, com painel administrativo, painel do dia para TV e vistoria em PDF | Next.js, Prisma, PostgreSQL, NextAuth | — |
-| [Parkiei](https://github.com/JhonathannHenrique/Parkiei) | TCS de ADS: vagas de estacionamento livres com ESP32-CAM e detecção de veículos por IA | C++ (ESP32), TensorFlow.js, HTML/CSS/JS | [parkiei.vercel.app](https://parkiei.vercel.app) |
-| [NR Detailer](https://github.com/JhonathannHenrique/NR-Detail) | Landing page de estética automotiva com agendamento pelo Google Agenda | React, TypeScript, Tailwind | [nrdetailer.com.br](https://nrdetailer.com.br) |
-| [Voluntários do Conhecimento](https://github.com/JhonathannHenrique/ProjetoRaizes) | Plataforma que conecta professores voluntários a ONGs educacionais | React, Express, MySQL, JWT | [proj-raizes.netlify.app](https://proj-raizes.netlify.app) |
-| [Laura Marcelino](https://github.com/JhonathannHenrique/LP-nova--Laura-Marcelino) | Site de social media com pré-renderização, JSON-LD e SEO local | React, Vite, Tailwind | [lauramarcelino.com.br](https://lauramarcelino.com.br) |
-| [Fintech Segura](https://github.com/JhonathannHenrique/fintechSegura) | Controle financeiro pessoal com foco em segurança (OWASP) | Node.js, Express, MySQL, React | — |
-| [Plataforma Senac](https://github.com/JhonathannHenrique/Jogo-PlataformaSenac) | Jogo de plataforma em canvas para totem interativo | React, TypeScript, Canvas | [plataforma-senac.netlify.app](https://plataforma-senac.netlify.app/) |
-| [Estufa inteligente](https://github.com/JhonathannHenrique/SistemaEmbarcado-ProjetoEstufa) | Controle de microclima de estufa com sensores e relé | Arduino, C++ | — |
-
-Também tenho apps em **Flutter** (ex.: [livraria](https://github.com/JhonathannHenrique/livraria-provafinal), [controle financeiro com SQLite](https://github.com/JhonathannHenrique/ControleFinanceiroPessoal), [requisições HTTP](https://github.com/JhonathannHenrique/RequisicoesHTTP)) e **APIs em Node.js** ([RESTful](https://github.com/JhonathannHenrique/API-RESTful), [MVC](https://github.com/JhonathannHenrique/API-estruturaMVC)).
-
 ## Métricas
 
 <p align="center">
