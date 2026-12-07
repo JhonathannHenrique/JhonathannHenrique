@@ -3,7 +3,7 @@
 # Olá, eu sou o Jhonathan Henrique 👨🏼‍💻
 
 <a href="https://jhonathanhenrique.com.br">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2EA043&center=true&vCenter=true&width=600&height=45&lines=Software+Developer;Do+backend+%C3%A0+interface;Automa%C3%A7%C3%A3o+e+Intelig%C3%AAncia+Artificial;P%C3%B3s+em+Engenharia+de+Software" alt="Software Developer · Do backend à interface · Automação e IA" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2EA043&center=true&vCenter=true&width=600&height=45&lines=Software+Developer;Do+backend+%C3%A0+interface;Automa%C3%A7%C3%A3o+e+Intelig%C3%AAncia+Artificial;P%C3%B3s+em+Engenharia+de+Software" alt="Software Developer · Do backend ao visual · Automação e IA" />
 </a>
 
 <p>
@@ -18,15 +18,15 @@
 
 ## Sobre mim
 
-Desenvolvedor de software focado em construir produtos digitais rápidos, acessíveis e bem estruturados, do backend à interface. Gosto de transformar problemas complexos em soluções simples de usar.
+Desenvolvedor de software focado em construir produtos digitais rápidos, acessíveis e bem estruturados, do backend ao visual. Gosto de desafios e transformar problemas em soluções simples de usar no dia a dia.
 
-- Formado em **Análise e Desenvolvimento de Sistemas**, cursando **Pós-Graduação em Engenharia de Software**
-- **3+ anos** de experiência e **20+ projetos** entregues
+- Formado em **Análise e Desenvolvimento de Sistemas** e **Pós-Graduação em Engenharia de Software**
+- **4+ anos** de experiência e **50+ projetos** entregues
 
 **No dia a dia eu trabalho com:**
 
-- **Aplicações web e mobile** modernas, organizadas e com foco na experiência de quem usa
-- **Automações** para reduzir tarefas manuais e ganhar produtividade
+- **Aplicações web e mobile** modernas, organizadas e com foco na usabilidade
+- **Automações** para reduzir tarefas manuais e ganhar produtividade na rotina
 - **Inteligência artificial** e novas tecnologias aplicadas a soluções reais
 
 ## Métricas
